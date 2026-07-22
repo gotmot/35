@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сайт-визитка</title>
+    <link rel="stylesheet" href="index.css" />
+    
+  </head>
+  <body>
+    <header>
+      <h1>Добро пожаловать!</h1>
+    </header>
+
+    <main>
+      <section class="about">
+        <div class="about__profile">
+          <img
+            id="profileAvatar"
+            src="q6fQWPx5XIPe6WZ77SAzAjdmUczmF3KQRjR1b3I1j72ZvNnJcX05NedM6DTMbofxrbe6fCDPLgo1DCiM6aQ_YmLU.jpg"
+            alt="Аватар профиля"
+            class="avatar"
+          />
+          <h2 id="profileName" class="name">Зверев Никита</h2>
+          <p id="profileDescription" class="description">
+            Я Зверев Никита, веб-дизайнер с опытом работы более 100 лет.
+          </p>
+        </div>
+
+        <ul class="skills">
+          <li>Разработка сайтов под ключ</li>
+          <li>UI/UX-дизайн</li>
+          <li>Оптимизация и SEO-продвижение</li>
+        </ul>
+      </section>
+
+      <section class="settings">
+        <h3>Настройки профиля</h3>
+        <form id="profileForm" class="profile-form">
+          <div class="form-group">
+            <label for="avatarInput">Аватар</label>
+            <div class="upload-zone">
+              <input
+                type="file"
+                id="avatarInput"
+                name="avatar"
+                accept="image/*"
+                class="input-file"
+              />
+              <label for="avatarInput" class="upload-label">
+                <span class="upload-icon">📁</span>
+                <span class="upload-text">Перетащите фото сюда или нажмите, чтобы выбрать</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fullNameInput">ФИО</label>
+            <input
+              type="text"
+              id="fullNameInput"
+              name="fullName"
+              placeholder="Введите ФИО"
+              required
+              class="input-text"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="descriptionInput">Описание</label>
+            <textarea
+              id="descriptionInput"
+              name="description"
+              placeholder="Опишите себя"
+              required
+              class="input-textarea"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Сохранить</button>
+        </form>
+      </section>
+
+      <section class="portfolio">
+        <h3>Портфолио</h3>
+        <div class="gallery">
+          <article class="gallery-item">
+            <img
+              src="news-aggregator-website-mockup-design-informative-visually-appealing-ui-mockup_130181-9964.avif"
+              alt="Проект 1"
+              class="gallery-img"
+            />
+            <h4>Проект 1</h4>
+            <p>Описание проекта 1.</p>
+            <a href="#" class="btn-link">Посмотреть</a>
+          </article>
+          <article class="gallery-item">
+            <img
+              src="original-0d0a74e82b5089b1dbf45513ead71e19.webp"
+              alt="Проект 2"
+              class="gallery-img"
+            />
+            <h4>Проект 2</h4>
+            <p>Описание проекта 2.</p>
+            <a href="#" class="btn-link">Посмотреть</a>
+          </article>
+          <article class="gallery-item">
+            <img
+              src="digital-marketing-agency-website-template-dark-mode_294843-18.avif"
+              alt="Проект 3"
+              class="gallery-img"
+            />
+            <h4>Проект 3</h4>
+            <p>Описание проекта 3.</p>
+            <a href="#" class="btn-link">Посмотреть</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <h3>Отзывы клиентов</h3>
+        <div class="review-list">
+          <article class="review">
+            <img
+              src="istockphoto-1081697080-612x612.jpg"
+              alt="Аватар клиента 1"
+              class="review-avatar"
+            />
+            <div class="review-content">
+              <p>Сайт просто шикарный. Не могу оторвать свой глаз. Не зря вложила в сайт 1 000 000р</p>
+              <strong>Анна Петрова</strong>
+            </div>
+          </article>
+          <article class="review">
+            <img
+              src="formal-man-wear-formalwear-isolated-black-background-with-copy-space_474717-157093.avif"
+              alt="Аватар клиента 2"
+              class="review-avatar"
+            />
+            <div class="review-content">
+              <p>Ваще красавчик мужичек. Все заказывайте у него.</p>
+              <strong>Сергей Волков</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contacts">
+        <h3>Контакты</h3>
+        <address class="contact-info">
+          <p>Адрес: г. Пенза, ул. Никитина, д. 18</p>
+          <p><a href="tel:+79033240829">+7 (903) 324-08-29</a></p>
+          <p><a href="mailto:gotmot555@gmail.com">gotmot555@gmail.com</a></p>
+        </address>
+
+        <div class="socials">
+          <a href="#" aria-label="ВКонтакте" class="social-link">
+            <span class="icon">VK</span>
+            <img src="images/vk.png" alt="ВКонтакте" />
+          </a>
+          <a href="#" aria-label="Telegram" class="social-link">
+            <span class="icon">TG</span>
+            <img src="images/tg.png" alt="Telegram" />
+          </a>
+        </div>
+
+        <form class="feedback-form">
+          <div class="form-group">
+            <label for="feedbackName">Ваше имя</label>
+            <input
+              type="text"
+              id="feedbackName"
+              placeholder="Ваше имя"
+              required
+              class="input-text"
+            />
+          </div>
+          <div class="form-group">
+            <label for="feedbackEmail">Ваш email</label>
+            <input
+              type="email"
+              id="feedbackEmail"
+              placeholder="Ваш email"
+              required
+              class="input-text"
+            />
+          </div>
+          <div class="form-group">
+            <label for="feedbackMessage">Сообщение</label>
+            <textarea
+              id="feedbackMessage"
+              placeholder="Сообщение"
+              required
+              class="input-textarea"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js" type="module"></script>
+  </body>
+</html>

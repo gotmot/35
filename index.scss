@@ -1,0 +1,216 @@
+$primary-color: #2c3e50;
+$accent-color: #3498db;
+$bg-color: #f4f6f8;
+$text-color: #333;
+$border-radius: 8px;
+$spacing: 16px;
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: $bg-color;
+  color: $text-color;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: $spacing * 2;
+  text-align: center;
+  background: $primary-color;
+  color: white;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: $spacing;
+}
+
+section {
+  margin-bottom: $spacing * 3;
+}
+
+h2, h3 {
+  color: $primary-color;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about__profile {
+  text-align: center;
+  margin-bottom: $spacing;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid $accent-color;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: $spacing;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skills li {
+  background: white;
+  padding: $spacing / 2 $spacing;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.settings {
+  background: white;
+  padding: $spacing;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.profile-form, .feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing;
+}
+
+.form-group label {
+  font-weight: bold;
+}
+
+.input-text, .input-textarea {
+  padding: $spacing / 2;
+  border: 1px solid #ccc;
+  border-radius: $border-radius;
+}
+
+.input-file {
+  cursor: pointer;
+}
+
+.btn {
+  background: $accent-color;
+  color: white;
+  padding: $spacing / 2 $spacing;
+  border: none;
+  border-radius: $border-radius;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: darken($accent-color, 10%);
+}
+
+.portfolio .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: $spacing;
+}
+
+.gallery-item {
+  background: white;
+  padding: $spacing;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: $border-radius;
+  margin-bottom: $spacing / 2;
+}
+
+.btn-link {
+  color: $accent-color;
+  text-decoration: underline;
+}
+
+.reviews .review-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing;
+}
+
+.review {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing;
+  background: white;
+  padding: $spacing;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.review-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.contacts .contact-info, .socials {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: $primary-color;
+}
+
+.social-link img {
+  width: 24px;
+  height: 24px;
+}
+
+// Адаптивность
+@media (max-width: 1024px) {
+  .skills {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .skills li {
+    text-align: left;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: $spacing;
+  }
+
+  main {
+    padding: $spacing / 2;
+  }
+
+  .about__profile .avatar {
+    width: 120px;
+    height: 120px;
+  }
+
+  .review {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .review-avatar {
+    margin: 0 auto;
+  }
+}
